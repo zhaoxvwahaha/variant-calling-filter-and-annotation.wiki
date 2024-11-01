@@ -38,16 +38,6 @@ java -jar snpEff.jar databases | grep -i plasmodium >plasmodium.snpeff.list
 ```
 
 ```bash
-wget https://datasetsnpeff.blob.core.windows.net/dataset/protocols.zip?sv=2019-10-10
-```  #空文件
-
-```bash
-java -Xmx8g -jar snpEff.jar test.1KG.vcf >zhl.test.1KG.vcf
-```
-
-java.lang.RuntimeException: Property: 'test.1KG.vcf.genome' not found in config file '/home/zhaohailong/snpEff/snpEff.config'
-
-```bash
 java -jar snpEff.jar databases | grep -i aedes > aedes.ref.list
 ```
 
@@ -55,5 +45,6 @@ java -jar snpEff.jar databases | grep -i aedes > aedes.ref.list
 less -S aedes.ref.list
 ```
 
-```bashjava -Xmx8g -jar /home/zhaohailong/snpEff/snpEff.jar -v -stats ex1.html Aedes_albopictus /home/zhaohailong/population_structure/filtered_random_20_samples.vcf.gz > ex1.ann.vcf
+```bash
+java -Xmx8g -jar /home/zhaohailong/snpEff/snpEff.jar -v -stats ex1.html Aedes_albopictus /home/zhaohailong/population_structure/filtered_random_20_samples.vcf.gz > ex1.ann.vcf
 ```
